@@ -12,3 +12,4 @@
  * 밑바닥부터 시작하는 딥러닝
 
 ### Note
+[2018년 9월 21일](https://github.com/Jaram2018/2018_DeepLearning/wiki/180921)
