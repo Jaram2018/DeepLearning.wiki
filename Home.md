@@ -16,3 +16,4 @@
 [2018년 9월 21일](https://github.com/Jaram2018/2018_DeepLearning/wiki/180921)<br>
 [2018년 9월 28일](https://github.com/Jaram2018/2018_DeepLearning/wiki/180928)<br>
 [2018년 10월 5일](https://github.com/Jaram2018/2018_DeepLearning/wiki/181005)<br>
+[2018년 10월 12일](https://github.com/Jaram2018/2018_DeepLearning/wiki/181012)<br>
